@@ -1,0 +1,254 @@
+[
+  {
+    "id": "prod-erp-core",
+    "slug": "sistemia-erp-core",
+    "name": "Sistemia ERP Core",
+    "tagline": "Uçtan uca finans, tedarik zinciri ve üretim süreçlerini tek merkezden yönetin.",
+    "description": "Orta ve büyük ölçekli işletmeler için tasarlanan Sistemia ERP Core; muhasebe, stok, satın alma, üretim planlama ve insan kaynakları modüllerini gerçek zamanlı veri akışıyla birleştirir. Modüler mimarisi sayesinde kurumunuzun büyüme hızına göre ölçeklenir.",
+    "category": "Kurumsal Yazılım",
+    "status": "active",
+    "featured": true,
+    "pricingModel": "Abonelik (SaaS)",
+    "priceLabel": "₺24.900 / ay",
+    "badge": "Popüler",
+    "features": [
+      "Çoklu şirket, şube ve döviz kuru desteği",
+      "e-Fatura, e-Arşiv ve e-İrsaliye tam entegrasyonu",
+      "Gerçek zamanlı stok ve depo barkod takibi",
+      "Rol bazlı yetkilendirme ve denetim izi (Audit Log)",
+      "REST & GraphQL API ile harici sistem bağlantısı"
+    ],
+    "specs": [
+      {
+        "label": "Dağıtım",
+        "value": "Bulut / On-Premise"
+      },
+      {
+        "label": "SLA",
+        "value": "%99.95 Uptime"
+      },
+      {
+        "label": "Uyumluluk",
+        "value": "GİB, KVKK, ISO 27001"
+      }
+    ],
+    "integrations": [
+      "GİB e-Dönüşüm",
+      "SAP Connector",
+      "Microsoft 365",
+      "Bankacılık API"
+    ],
+    "createdAt": "2026-01-15T09:00:00.000Z",
+    "updatedAt": "2026-11-20T14:30:00.000Z"
+  },
+  {
+    "id": "prod-cloud-orchestrator",
+    "slug": "sistemia-cloud-orchestrator",
+    "name": "Sistemia Cloud Orchestrator",
+    "tagline": "Hibrit ve çoklu bulut altyapıları için otomatik orkestrasyon ve maliyet kontrolü.",
+    "description": "Kubernetes kümelerinizi, sanal sunucularınızı ve depolama kaynaklarınızı tek bir kontrol panelinden yönetin. Otomatik ölçeklendirme politikaları ve FinOps analizleriyle bulut maliyetlerinizi %35'e kadar optimize edin.",
+    "category": "Bulut & Altyapı",
+    "status": "active",
+    "featured": true,
+    "pricingModel": "Lisans",
+    "priceLabel": "₺18.500 / ay",
+    "badge": "Enterprise",
+    "features": [
+      "Tek tıkla Kubernetes & Docker küme kurulumu",
+      "Otomatik yedekleme ve felaket kurtarma (DR)",
+      "Anlık kaynak tüketimi ve FinOps maliyet raporu",
+      "Terraform ve Ansible şablon desteği",
+      "7/24 proaktif alarm ve olay yönetimi"
+    ],
+    "specs": [
+      {
+        "label": "Altyapı",
+        "value": "Multi-Cloud & Bare Metal"
+      },
+      {
+        "label": "Yedekleme",
+        "value": "RPO < 5 dk / RTO < 15 dk"
+      },
+      {
+        "label": "Güvenlik",
+        "value": "Zero-Trust Ağ Politikası"
+      }
+    ],
+    "integrations": [
+      "Kubernetes",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Prometheus"
+    ],
+    "createdAt": "2026-02-10T10:15:00.000Z",
+    "updatedAt": "2026-11-18T11:00:00.000Z"
+  },
+  {
+    "id": "prod-shield-soc",
+    "slug": "sistemia-shield-siem",
+    "name": "Sistemia Shield SIEM & SOC",
+    "tagline": "Yapay zeka destekli tehdit algılama, log korelasyonu ve anlık olay müdahalesi.",
+    "description": "Kurumsal ağınızdaki tüm güvenlik olaylarını milisaniyeler içinde analiz eden Sistemia Shield, anomali tespiti ve otomatik karantina kurallarıyla siber saldırılara karşı proaktif koruma sağlar.",
+    "category": "Siber Güvenlik",
+    "status": "active",
+    "featured": true,
+    "pricingModel": "Özel Teklif",
+    "priceLabel": "Kurumsal Teklif",
+    "badge": "Yeni",
+    "features": [
+      "Saniyede 100.000+ log işleme ve korelasyon",
+      "MITRE ATT&CK çerçevesiyle eşleştirilmiş alarmlar",
+      "KVKK ve 5651 sayılı kanuna tam uyumlu zaman damgalı loglama",
+      "SOAR otomasyonu ile anlık IP/oturum engelleme",
+      "Haftalık yönetici güvenlik skoru raporları"
+    ],
+    "specs": [
+      {
+        "label": "Log Saklama",
+        "value": "Şifreli WORM Arşiv (10 Yıl)"
+      },
+      {
+        "label": "Tespit Süresi",
+        "value": "< 2 saniye"
+      },
+      {
+        "label": "Uyumluluk",
+        "value": "5651, KVKK, ISO 27001"
+      }
+    ],
+    "integrations": [
+      "Fortinet",
+      "Palo Alto",
+      "Active Directory",
+      "CrowdStrike"
+    ],
+    "createdAt": "2026-03-05T08:45:00.000Z",
+    "updatedAt": "2026-12-01T16:20:00.000Z"
+  },
+  {
+    "id": "prod-insight-bi",
+    "slug": "sistemia-insight-ai",
+    "name": "Sistemia Insight AI & BI",
+    "tagline": "Kurumsal verilerinizden doğal dil ile anlık raporlar ve tahminleme modelleri üretin.",
+    "description": "ERP, CRM ve veri ambarlarınızdaki dağınık verileri tek bir semantik katmanda birleştirir. Yönetici ekipleri teknik SQL bilgisine ihtiyaç duymadan Türkçe doğal dil sorgularıyla interaktif panolar oluşturabilir.",
+    "category": "Veri & Yapay Zeka",
+    "status": "active",
+    "featured": false,
+    "pricingModel": "Abonelik (SaaS)",
+    "priceLabel": "₺14.900 / ay",
+    "badge": "AI Destekli",
+    "features": [
+      "Türkçe doğal dil ile veri sorgulama (Text-to-SQL)",
+      "Satış, nakit akışı ve talep tahminleme modelleri",
+      "Otomatik zamanlanmış PDF/Excel yönetim raporları",
+      "Satır bazlı veri güvenliği (Row-Level Security)",
+      "BigQuery, PostgreSQL ve MSSQL doğrudan bağlantı"
+    ],
+    "specs": [
+      {
+        "label": "Veri Kaynağı",
+        "value": "40+ Hazır Konnektör"
+      },
+      {
+        "label": "Model",
+        "value": "Kurumsal İzole LLM"
+      },
+      {
+        "label": "Güncelleme",
+        "value": "Gerçek Zamanlı / CDC"
+      }
+    ],
+    "integrations": [
+      "PostgreSQL",
+      "Microsoft SQL",
+      "BigQuery",
+      "Snowflake",
+      "Slack"
+    ],
+    "createdAt": "2026-04-20T12:00:00.000Z",
+    "updatedAt": "2026-11-25T09:10:00.000Z"
+  },
+  {
+    "id": "prod-iot-factory",
+    "slug": "sistemia-iot-pulse",
+    "name": "Sistemia IoT Pulse",
+    "tagline": "Endüstriyel sahalar için gerçek zamanlı makine izleme ve kestirimci bakım platformu.",
+    "description": "Üretim hatlarınızdaki sensör, PLC ve SCADA verilerini toplayarak OEE (Genel Ekipman Verimliliği) metriklerini anlık izleyin. Arızaları oluşmadan önce tespit ederek plansız duruşları ortadan kaldırın.",
+    "category": "IoT & Otomasyon",
+    "status": "active",
+    "featured": false,
+    "pricingModel": "Lisans",
+    "priceLabel": "₺21.000 / ay",
+    "features": [
+      "OPC-UA, MQTT ve Modbus protokol desteği",
+      "Canlı OEE, duruş ve enerji tüketimi panoları",
+      "Titreşim ve sıcaklık verisiyle kestirimci bakım",
+      "Edge Gateway ile kesintisiz çevrimdışı tamponlama",
+      "ERP bakım emri otomatik tetikleme"
+    ],
+    "specs": [
+      {
+        "label": "Protokoller",
+        "value": "MQTT, OPC-UA, Modbus TCP"
+      },
+      {
+        "label": "Gecikme",
+        "value": "< 200 ms Edge-to-Cloud"
+      },
+      {
+        "label": "Kapasite",
+        "value": "100.000+ Eşzamanlı Sensör"
+      }
+    ],
+    "integrations": [
+      "Siemens S7",
+      "Schneider SCADA",
+      "Sistemia ERP Core",
+      "Grafana"
+    ],
+    "createdAt": "2026-06-12T15:30:00.000Z",
+    "updatedAt": "2026-11-12T10:05:00.000Z"
+  },
+  {
+    "id": "prod-crm-connect",
+    "slug": "sistemia-crm-360",
+    "name": "Sistemia CRM 360",
+    "tagline": "B2B satış, teklif ve müşteri destek süreçlerinizi akıllı iş akışlarıyla hızlandırın.",
+    "description": "Müşteri adayından sözleşme yenilemeye kadar tüm B2B yaşam döngüsünü yönetin. Teklif onay süreçleri, saha satış takibi ve SLA bazlı destek masası modülleriyle müşteri memnuniyetini artırın.",
+    "category": "Kurumsal Yazılım",
+    "status": "active",
+    "featured": false,
+    "pricingModel": "Abonelik (SaaS)",
+    "priceLabel": "₺9.500 / ay",
+    "features": [
+      "Özelleştirilebilir satış hunisi (Pipeline) ve teklif oluşturucu",
+      "Çağrı merkezi ve e-posta gelen kutusu entegrasyonu",
+      "SLA takipli kurumsal destek bileti (Helpdesk) sistemi",
+      "Mobil saha ekibi ziyaret ve konum doğrulama",
+      "Otomatik sözleşme yenileme hatırlatıcıları"
+    ],
+    "specs": [
+      {
+        "label": "Kullanıcı",
+        "value": "Sınırsız Rol & Ekip"
+      },
+      {
+        "label": "Erişim",
+        "value": "Web, iOS & Android PWA"
+      },
+      {
+        "label": "API",
+        "value": "Webhook & REST API"
+      }
+    ],
+    "integrations": [
+      "Microsoft Teams",
+      "WhatsApp Business",
+      "Sistemia ERP Core",
+      "Outlook"
+    ],
+    "createdAt": "2026-08-01T11:00:00.000Z",
+    "updatedAt": "2026-12-03T13:45:00.000Z"
+  }
+]

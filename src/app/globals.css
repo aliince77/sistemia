@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sistemia-navy: #0f1e33;
+    --sistemia-navy-deep: #091322;
+    --sistemia-navy-light: #1a2f4f;
+    --sistemia-teal: #27a99a;
+    --sistemia-teal-dark: #16877f;
+    --sistemia-gold: #c5a66a;
+    --sistemia-surface: #f7f9fc;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f7f9fc;
+    color: #0f1e33;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
