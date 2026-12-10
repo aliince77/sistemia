@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { isAdminAuthenticated } from "@/lib/auth";
 import {
   deleteProduct,
   getProductById,
@@ -33,6 +34,13 @@ export async function GET(_request: NextRequest, context: RouteContext) {
 
 export async function PUT(request: NextRequest, context: RouteContext) {
   try {
+    if (!(await isAdminAuthenticated())) {
+      return NextResponse.json(
+        { error: "Bu işlem için yönetici girişi gereklidir." },
+        { status: 401 }
+      );
+    }
+
     const { id } = await context.params;
     const body = (await request.json()) as Partial<ProductInput>;
 
@@ -64,6 +72,13 @@ export async function PATCH(request: NextRequest, context: RouteContext) {
 
 export async function DELETE(_request: NextRequest, context: RouteContext) {
   try {
+    if (!(await isAdminAuthenticated())) {
+      return NextResponse.json(
+        { error: "Bu işlem için yönetici girişi gereklidir." },
+        { status: 401 }
+      );
+    }
+
     const { id } = await context.params;
     const deleted = await deleteProduct(id);
 

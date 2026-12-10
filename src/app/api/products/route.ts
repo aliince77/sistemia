@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { isAdminAuthenticated } from "@/lib/auth";
 import {
   createProduct,
   getAllProducts,
@@ -13,7 +14,8 @@ const VALID_STATUS: ProductStatus[] = ["active", "draft", "archived"];
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
-    const includeAll = searchParams.get("all") === "true";
+    const includeAll =
+      searchParams.get("all") === "true" && (await isAdminAuthenticated());
     const category = searchParams.get("category") ?? undefined;
     const query = searchParams.get("q")?.trim().toLowerCase() ?? "";
 
@@ -46,6 +48,13 @@ export async function GET(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
+    if (!(await isAdminAuthenticated())) {
+      return NextResponse.json(
+        { error: "Bu işlem için yönetici girişi gereklidir." },
+        { status: 401 }
+      );
+    }
+
     const body = (await request.json()) as Partial<ProductInput>;
 
     if (!body.name?.trim() || !body.tagline?.trim() || !body.description?.trim()) {
