@@ -1,5 +1,43 @@
 [
   {
+    "id": "prod-protokol360",
+    "slug": "protokol360",
+    "name": "Protokol360",
+    "tagline": "Makam, kurum ve ekip yönetiminde tek merkez: görev takibi, toplantı ajandası, çağrı yönetimi ve kurum içi iletişim platformu.",
+    "description": "Kaymakamlıklar, valilikler, belediyeler, kamu kurumları, şirketler ve yöneticiler için tasarlanan Protokol360; görev takibi, makam randevu ajandası, çağrı & kurum protokol rehberi ve kurum içi mesajlaşmayı tam veri izolasyonuyla tek güvenli platformda birleştirir. Mobil PWA desteği ve 5 farklı tema seçeneğiyle her cihazdan kesintisiz çalışır.",
+    "category": "Kurumsal Yazılım",
+    "status": "active",
+    "featured": true,
+    "pricingModel": "Abonelik (SaaS)",
+    "priceLabel": "Kurumsal Teklif",
+    "badge": "Canlı Ürün",
+    "externalUrl": "https://protokol360.com",
+    "features": [
+      "Kurum bazlı tam veri izolasyonu (her kurum yalnızca kendi verisini görür)",
+      "İki adımlı doğrulama (E-posta OTP & Authenticator 2FA)",
+      "Görev kabul saat/tarih kaydı ve anlık % ilerleme bildirimleri",
+      "Özel kalem, makam şoförü, koruma ve personel arası anlık mesajlaşma & acil uyarılar",
+      "Makam randevuları, toplantı & etkinlik ajandası yönetimi",
+      "Gelen/giden çağrı takibi, geri dönüş hatırlatmaları ve kurum protokol rehberi",
+      "Excel, CSV ve yazdırılabilir raporlama & denetim izi",
+      "Telefon ana ekranına eklenebilen Mobil PWA ve 5 farklı tema desteği"
+    ],
+    "specs": [
+      { "label": "Canlı Platform", "value": "protokol360.com" },
+      { "label": "Kimlik Doğrulama", "value": "E-posta OTP & 2FA" },
+      { "label": "Mimari", "value": "Multi-Tenant Veri İzolasyonu" },
+      { "label": "Erişim", "value": "Web & Mobil PWA (5 Tema)" }
+    ],
+    "integrations": [
+      "E-posta OTP",
+      "Authenticator 2FA",
+      "Excel / CSV Dışa Aktarım",
+      "Mobil PWA"
+    ],
+    "createdAt": "2026-12-08T10:00:00.000Z",
+    "updatedAt": "2026-12-11T01:25:00.000Z"
+  },
+  {
     "id": "prod-erp-core",
     "slug": "sistemia-erp-core",
     "name": "Sistemia ERP Core",

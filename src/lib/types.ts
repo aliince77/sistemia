@@ -29,6 +29,7 @@ export interface Product {
   pricingModel: PricingModel;
   priceLabel: string;
   badge?: string;
+  externalUrl?: string;
   features: string[];
   specs: ProductSpec[];
   integrations: string[];
@@ -47,6 +48,7 @@ export interface ProductInput {
   pricingModel: PricingModel;
   priceLabel: string;
   badge?: string;
+  externalUrl?: string;
   features: string[];
   specs?: ProductSpec[];
   integrations?: string[];

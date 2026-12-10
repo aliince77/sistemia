@@ -4,6 +4,7 @@ import {
   ArrowLeft,
   CheckCircle2,
   Cpu,
+  ExternalLink,
   Layers,
   Puzzle,
   Send,
@@ -121,6 +122,18 @@ export default async function ProductDetailPage({ params }: PageProps) {
               <Send className="h-4 w-4" />
               Demo &amp; Teklif Talep Et
             </Link>
+
+            {product.externalUrl && (
+              <a
+                href={product.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/20"
+              >
+                <ExternalLink className="h-4 w-4" />
+                Canlı Platforma Git
+              </a>
+            )}
           </div>
 
           {product.specs.length > 0 && (

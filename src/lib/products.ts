@@ -115,6 +115,7 @@ export async function createProduct(input: ProductInput): Promise<Product> {
     pricingModel: input.pricingModel,
     priceLabel: input.priceLabel.trim(),
     badge: input.badge?.trim() || undefined,
+    externalUrl: input.externalUrl?.trim() || undefined,
     features: input.features.map((f) => f.trim()).filter(Boolean),
     specs: (input.specs ?? []).filter((s) => s.label.trim() && s.value.trim()),
     integrations: (input.integrations ?? []).map((i) => i.trim()).filter(Boolean),
@@ -160,6 +161,10 @@ export async function updateProduct(
       patch.priceLabel !== undefined ? patch.priceLabel.trim() : current.priceLabel,
     badge:
       patch.badge !== undefined ? patch.badge.trim() || undefined : current.badge,
+    externalUrl:
+      patch.externalUrl !== undefined
+        ? patch.externalUrl.trim() || undefined
+        : current.externalUrl,
     features:
       patch.features !== undefined
         ? patch.features.map((f) => f.trim()).filter(Boolean)
