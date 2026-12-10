@@ -7,11 +7,21 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
-            <img
-              src="/brand/sistemia-logo-dark.svg"
-              alt="Sistemia"
-              className="h-12 w-auto"
-            />
+            <div className="flex items-center gap-3.5">
+              <img
+                src="/brand/sistemia-mark.svg"
+                alt="Sistemia"
+                className="h-12 w-12 shrink-0 rounded-xl border border-[#27A99A]/30"
+              />
+              <div className="flex flex-col leading-none">
+                <span className="text-2xl font-extrabold tracking-tight text-white">
+                  SISTEM<span className="text-[#27A99A]">IA</span>
+                </span>
+                <span className="mt-1 text-[10.5px] font-semibold tracking-[0.16em] text-slate-400">
+                  YAZILIM VE BİLİŞİM TEKNOLOJİLERİ
+                </span>
+              </div>
+            </div>
             <p className="text-sm leading-relaxed text-slate-400">
               Kurumsal ölçekte yazılım mimarisi, bulut altyapı yönetimi, siber
               güvenlik ve yapay zeka destekli iş çözümleri geliştiriyoruz.

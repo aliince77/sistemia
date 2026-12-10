@@ -19,13 +19,21 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-3 shrink-0">
+      <div className="mx-auto flex h-22 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <Link href="/" className="flex items-center gap-3.5 shrink-0 group">
           <img
-            src="/brand/sistemia-logo.svg"
-            alt="Sistemia Kurumsal"
-            className="h-11 w-auto"
+            src="/brand/sistemia-mark.svg"
+            alt="Sistemia Amblem"
+            className="h-12 w-12 shrink-0 rounded-xl shadow-sm transition-transform group-hover:scale-105"
           />
+          <div className="flex flex-col leading-none">
+            <span className="text-xl sm:text-2xl font-extrabold tracking-tight text-[#0F1E33]">
+              SISTEM<span className="text-[#16877F]">IA</span>
+            </span>
+            <span className="mt-1 text-[10px] sm:text-[11px] font-semibold tracking-[0.16em] text-[#526273]">
+              YAZILIM VE BİLİŞİM TEKNOLOJİLERİ
+            </span>
+          </div>
         </Link>
 
         <nav className="hidden md:flex items-center gap-1">
